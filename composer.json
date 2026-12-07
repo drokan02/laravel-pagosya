@@ -1,0 +1,33 @@
+{
+    "name": "drokan02/laravel-pagosya",
+    "description": "Integración independiente de PagosYa para Laravel",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/http": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/console": "^11.0 || ^12.0 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Drokan\\PagosYa\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Drokan\\PagosYa\\PagosYaServiceProvider"
+            ],
+            "aliases": {
+                "PagosYa": "Drokan\\PagosYa\\Facades\\PagosYa"
+            }
+        }
+    },
+    "scripts": {
+        "test": [
+            "@php tests/run.php",
+            "@php tests/config-publication.php"
+        ]
+    }
+}

@@ -1,0 +1,46 @@
+PASS Sandbox checkout payload and response
+PASS White Label preview
+PASS Production endpoint and credential
+PASS Reject invalid amounts locally
+PASS Currency and order reference validation
+PASS Sandbox expiration limits
+PASS Production expiration and branding restrictions
+PASS Missing and mismatched credentials
+PASS Missing or invalid return URL
+PASS Optional JSON objects
+PASS HTTP 401 and 402 handling
+PASS HTTP 409/429/503 do not retry
+PASS Invalid response and missing checkout ID
+PASS Production status preserves URL and bearer
+PASS Reject external status URL and unsafe paths
+PASS Sandbox blocks status and billing
+PASS Webhook HMAC authentic and tampered
+PASS Only completed marks payment as completed
+PASS Billing summary uses dedicated token
+PASS Billing resources and pagination
+PASS Billing credential must be independent
+PASS Unsafe base URL rejected
+
+22/22 tests passed.
+PASS Successful discovery publishes exact default config and creates directory
+PASS Existing config is preserved on repeated discovery
+PASS Other commands do not publish
+PASS Failed discovery does not publish
+PASS Non-console boot does not publish or register listener
+PASS Blocked destination directory yields warning, not fatal error
+PASS Manual publication tag remains registered
+
+7/7 configuration tests passed.
+No syntax errors detected in config/pagosya.php
+No syntax errors detected in src/Contracts/TransportInterface.php
+No syntax errors detected in src/Exceptions/PagosYaException.php
+No syntax errors detected in src/PagosYaServiceProvider.php
+No syntax errors detected in src/PagosYaClient.php
+No syntax errors detected in src/Facades/PagosYa.php
+No syntax errors detected in src/Enums/BrandingMode.php
+No syntax errors detected in src/Enums/PaymentStatus.php
+No syntax errors detected in src/Console/SandboxCheckCommand.php
+No syntax errors detected in src/Transport/LaravelTransport.php
+No syntax errors detected in tests/config-publication.php
+No syntax errors detected in tests/run.php
+composer.json JSON valido
